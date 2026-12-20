@@ -7,12 +7,12 @@
   報告してください．
 
   * ``01.Clustering.ipynb`` クラスタリング(kmeans 法)に関する基本的な実験
-  * ``02.DimensionReduction.ipynb`` 教師なし学習を使った次元削減の演習問題です．
-  * ``03.CNNFeatureClustering.ipynb`` CNN を用いた特徴のクラスタリング
+  * ``02.DimenstionReduction.ipynb`` 教師なし学習を使った次元削減の演習問題です．
+  * ``03.CNNFeature.ipynb`` CNN を用いた特徴のクラスタリング
   * ``04.AutoEncoder.ipynb`` 自己符号化器と変分自己符号化器を用いた実験
   * ``05.SelfSupervised.ipynb`` 自己教師あり学習を用いた識別問題（選択実験課題）
 
-  実験を行う Jupyter Notebook として，`01.answer.ipynb`~`05.anser.ipynb` を用意していますので，
+  実験を行う Jupyter Notebook として，`01.answer.ipynb`~`05.answer.ipynb` を用意していますので，
   こちらで実験を行ってください．
 
 * 実験レポートの提出にかんしては，
