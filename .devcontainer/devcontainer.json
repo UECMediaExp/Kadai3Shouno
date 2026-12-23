@@ -16,11 +16,11 @@
     // pyproject.toml に dependencies 書いているので requirements.txt は不要？
     // "postCreateCommand": "python3 -m pip install -U pip setuptools wheel && pip install -e .",
     "postCreateCommand": "python3 -m pip install -U pip setuptools wheel && python3 -m pip install -r requirements.txt",
-    // 2. GPU無効化
-    "dev.containers.gpuAvailability": "none",
+    // 2. GPU：あるホスト（NVIDIA Container Toolkit 導入済み）では渡し，ない環境（mac など）では CPU で起動する
+    "hostRequirements": {
+        "gpu": "optional"
+    },
     "runArgs": [
-        //"--gpus",
-        //"all",
         // （任意）大規模なデータを扱う場合、共有メモリサイズを増やすと効果的なことがあります
         "--shm-size=8g"
     ],
